@@ -17,9 +17,9 @@ export default function Header() {
         </div>
         <div>
           <ul className='flex gap-7'>
-            <li>New</li>
-            <li>Watches</li>
-            <li>Brands</li>
+            <li className='cursor-pointer hover:text-indigo-800 transition duration-150'>New</li>
+            <li className='cursor-pointer hover:text-indigo-800 transition duration-150'>Watches</li>
+            <li className='cursor-pointer hover:text-indigo-800 transition duration-150'>Brands</li>
           </ul>
         </div>
       </div>
