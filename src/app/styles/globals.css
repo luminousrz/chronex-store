@@ -7,6 +7,11 @@
 @tailwind components;
 @tailwind utilities;
 
-body{
-    background-color: rgb(211, 211, 208);
+:root{
+    background-color: white;
+    --searchBox: #d2deef;
+}
+.dark{
+    background-color: #242e40;
+    --searchBox:#334e73;
 }
