@@ -5,6 +5,7 @@ import { Menu } from 'lucide-react';
 import { Search } from 'lucide-react';
 
 import ThemeToggle from './module/controls/ThemeToggle';
+import Link from 'next/link';
 
 export default function Header() {
   return (
@@ -12,12 +13,12 @@ export default function Header() {
       <div className='font-archivo mt-5 pb-5 px-8 shadow-md'>
         <div className="sm:flex justify-around items-center hidden">
           <div className="flex gap-8 items-center justify-center w-[238px]">
-            <UserRound className="stroke-1 w-5" />
+            <Link href={`./login`}><UserRound className="stroke-1 w-5" /></Link>
             <ShoppingCart className="stroke-1 w-5" />
             <ThemeToggle/>
           </div>
 
-          <div className="font-archivobold text-2xl">
+          <div className="font-archivobold text-2xl text-indigo-950">
             chronex
           </div>
 
@@ -27,7 +28,7 @@ export default function Header() {
               <input
                 type="text"
                 placeholder="searching.."
-                className="pl-8 pr-3 py-1 bg-transparent outline-0 text-gray-300 placeholder:text-[14px]"
+                className="pl-8 pr-3 py-1 bg-transparent outline-0 text-gray-700 placeholder:text-[14px]"
               />
             </div>
           </div>
